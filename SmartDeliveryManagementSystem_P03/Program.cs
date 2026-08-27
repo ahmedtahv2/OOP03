@@ -6,6 +6,18 @@ namespace SmartDeliveryManagementSystem_P03
     {
         static void Main(string[] args)
         {
+            #region Theoretical Questions 
+            //Q1 :
+            //a) overloading -> when we change the parameters type , order and count of parameters but with the same name
+            //   overriding -> when we change the behavior of a method but the parameters and name be the same to the base
+            //b) stattic binding depending on the reference type and it works in the compile time by the Compiler 
+            //   dynamic binding depending on the object and it works in the run time by the CLR 
+
+            //Q2 :
+            //a) we make it cannot iherited by another class
+            //b) seald class make the class cannot be inherit by other classes but the seald method make the method cannot override it from the drived classes
+            //c) No, because when we put seald we say to the compiler that method is the last implementation of this method
+            #endregion
             DeliveryCenter center = new DeliveryCenter();
 
             // Center Name
